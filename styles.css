@@ -4,14 +4,14 @@
     display:grid;
      gap:5px;
     grid-template-columns:124px 124px 124px 124px 124px
-    grid-template-rows: repeat(5,1fr);
+   grid-template-columns: 242.5px 242.5px 242.5px 242.5px;
    height:400px;
 color:white;
 font-size:28px;
 }
 .item1{
 	background-color:green;
-	grid-column:span4/auto;
+	grid-column: span 4;
 
 }
 .item2{
