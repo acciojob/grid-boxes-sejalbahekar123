@@ -1,1 +1,92 @@
-/*  your css code here. If applicable */
+#grid{
+	 max-width: 1000px;
+    margin:auto;
+    display:grid;
+     gap:5px;
+    grid-template-columns:repeat(4,1fr);
+    grid-template-rows: repeat(5,1fr);
+   height:400px;
+color:white;
+font-size:28px;
+}
+.item1{
+	background-color:green;
+	grid-column:1/5;
+
+}
+.item2{
+	grid-row:2/6;
+background-color:green;
+}
+.item3{
+	grid-column:2/3;
+	background-color:green;
+}
+
+.item4{
+		grid-column:3/5;
+	background-color:green;
+}
+.item5{
+	grid-column:2/4;
+	background-color:green;
+}
+
+.item6{
+	grid-column:4/5;
+	background-color:green;
+}
+
+.item7{
+	
+	grid-column:2/3;
+	background-color:green;
+
+
+}
+.item8{
+	grid-column:3/4;
+	background-color:green;
+}
+
+.item9{
+	grid-column:4/5;
+	background-color:green;
+}
+
+.item10{
+	grid-column:2/5;
+	background-color:green;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
